@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orange County Cleaning Service — Anaheim, CA</title>
+  <meta name="description" content="Orange County Cleaning Service — Professional, reliable house cleaning in Anaheim and Orange County, CA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --primary: #2563eb; --primary-dark: #1d4ed8; --accent: #22c55e; --text: #1a1a2e; --text-light: #555; --bg: #ffffff; --bg-alt: #f8f9fc; --radius: 12px; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: var(--text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .nav { position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); z-index: 100; border-bottom: 1px solid #eee; }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .nav-brand { font-weight: 800; font-size: 1.4rem; color: var(--primary); }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { font-weight: 500; font-size: 0.95rem; color: var(--text-light); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-cta { background: var(--primary); color: #fff !important; padding: 0.6rem 1.5rem; border-radius: 8px; font-weight: 600; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--primary-dark); }
+    .hero { padding: 8rem 2rem 5rem; background: linear-gradient(135deg, var(--bg-alt) 0%, #fff 100%); text-align: center; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.2rem; }
+    .hero h1 span { color: var(--primary); }
+    .hero p { font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin: 0 auto 2rem; }
+    .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.9rem 2rem; border-radius: 10px; font-weight: 600; font-size: 1rem; transition: all 0.2s; cursor: pointer; border: none; }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.1); }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+    .services { padding: 5rem 2rem; background: var(--bg); }
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-header h2 { font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .section-header p { color: var(--text-light); font-size: 1.1rem; }
+    .services-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .service-card { background: var(--bg-alt); border-radius: var(--radius); padding: 2rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .service-icon { width: 56px; height: 56px; background: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; font-size: 1.5rem; }
+    .service-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .service-card p { color: var(--text-light); font-size: 0.95rem; }
+    .about { padding: 5rem 2rem; background: var(--bg-alt); }
+    .about-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+    .about-inner h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    .about-inner p { color: var(--text-light); font-size: 1.05rem; margin-bottom: 1rem; }
+    .reviews { padding: 5rem 2rem; background: var(--bg); }
+    .reviews-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .review-card { background: var(--bg-alt); border-radius: var(--radius); padding: 2rem; }
+    .review-stars { color: #f59e0b; font-size: 1.2rem; margin-bottom: 0.8rem; }
+    .review-text { color: var(--text-light); font-style: italic; margin-bottom: 1rem; font-size: 0.95rem; }
+    .review-author { font-weight: 600; font-size: 0.9rem; }
+    .cta-section { padding: 5rem 2rem; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); text-align: center; color: #fff; }
+    .cta-section h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    .cta-section p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .btn-white { background: #fff; color: var(--primary); font-weight: 700; }
+    .btn-white:hover { background: #f0f0f0; transform: translateY(-1px); }
+    .footer { padding: 3rem 2rem; background: var(--text); color: #ccc; text-align: center; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-brand { font-weight: 700; font-size: 1.2rem; color: #fff; margin-bottom: 0.5rem; }
+    .footer-info { font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .footer-copy { margin-top: 1.5rem; font-size: 0.8rem; opacity: 0.6; }
+    @media (max-width: 768px) { .nav-links { display: none; } .hero { padding: 7rem 1.5rem 3rem; } .services, .about, .reviews, .cta-section { padding: 3rem 1.5rem; } }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">OC Cleaning Service</a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="tel:7146608971" class="nav-cta">Call Now</a>
+      </div>
+    </div>
+  </nav>
+  <section class="hero">
+    <h1>Anaheim's Trusted <span>Cleaning Experts</span></h1>
+    <p>Professional, thorough, and reliable cleaning services for homes and businesses across Anaheim and Orange County. We leave every space spotless.</p>
+    <div class="hero-buttons">
+      <a href="tel:7146608971" class="btn btn-primary">📞 Call for a Free Quote</a>
+      <a href="#services" class="btn btn-outline">Our Services</a>
+    </div>
+  </section>
+  <section class="services" id="services">
+    <div class="section-header">
+      <h2>What We Do</h2>
+      <p>From routine maintenance to deep cleans, we've got every corner covered.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon">🧹</div><h3>House Cleaning</h3><p>Regular and one-time cleaning for homes of all sizes. Kitchens, bathrooms, bedrooms — spotless every time.</p></div>
+      <div class="service-card"><div class="service-icon">✨</div><h3>Deep Cleaning</h3><p>A thorough top-to-bottom clean that gets into every corner, including appliances, baseboards, and more.</p></div>
+      <div class="service-card"><div class="service-icon">🏠</div><h3>Move In / Move Out</h3><p>Start fresh or leave on the right foot. We handle the full clean so you don't have to stress.</p></div>
+      <div class="service-card"><div class="service-icon">🧽</div><h3>Commercial Cleaning</h3><p>Keep your office or business space clean and professional. Flexible scheduling around your hours.</p></div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-inner">
+      <h2>About Orange County Cleaning Service</h2>
+      <p>We're a locally owned cleaning company serving the Anaheim area and greater Orange County. Our team takes pride in delivering consistent, high-quality results on every single visit.</p>
+      <p>We use safe, effective cleaning products and pay close attention to the details that matter — because your home deserves more than a quick once-over.</p>
+      <p>Whether it's a weekly refresh or a full deep clean, we show up on time and get the job done right. That's our promise.</p>
+    </div>
+  </section>
+  <section class="reviews" id="reviews">
+    <div class="section-header"><h2>What Our Customers Say</h2></div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Very detailed and well done. My house hasn't looked this clean in years — I'll definitely be booking again."</p><div class="review-author">— Maria T., Anaheim</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"They came on time, worked efficiently, and left everything sparkling. Super professional team."</p><div class="review-author">— James R., Orange</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Booked them for a move-out clean and they went above and beyond. Got my full deposit back. Highly recommend!"</p><div class="review-author">— Sandra L., Fullerton</div></div>
+    </div>
+  </section>
+  <section class="cta-section">
+    <h2>Ready for a Cleaner Home?</h2>
+    <p>Contact us today for a free quote. Serving Anaheim and all of Orange County.</p>
+    <a href="tel:7146608971" class="btn btn-white">Call (714) 660-8971</a>
+  </section>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Orange County Cleaning Service</div>
+      <div class="footer-info">2213 S. South St., Anaheim, CA</div>
+      <div class="footer-info">(714) 660-8971</div>
+      <div class="footer-copy">&copy; 2026 Orange County Cleaning Service. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
